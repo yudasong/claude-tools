@@ -1,0 +1,13 @@
+{
+  "name": "codex-review",
+  "version": "2.0.0",
+  "description": "Research-grade agentic review loop: OpenAI's Codex reviews changes read-only with severity-tiered, evidence-backed findings; Claude fixes or pushes back with reasoning in a stateful multi-turn dialogue (via codex exec resume) until approval, stalemate escalation, or the pass cap.",
+  "author": {
+    "name": "Yuda Song"
+  },
+  "keywords": ["code-review", "codex", "review-loop", "research", "reproducibility"],
+  "license": "MIT",
+  "components": {
+    "skills": ["skills/"]
+  }
+}
